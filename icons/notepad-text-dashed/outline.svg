@@ -1,3 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M8 2v4" /><path d="M12 2v4" /><path d="M16 2v4" /><path d="M16 4h2a2 2 0 0 1 2 2v2" /><path d="M20 12v2" /><path d="M20 18v2a2 2 0 0 1-2 2h-1" /><path d="M13 22h-2" /><path d="M7 22H6a2 2 0 0 1-2-2v-2" /><path d="M4 14v-2" /><path d="M4 8V6a2 2 0 0 1 2-2h2" /><path d="M8 10h6" /><path d="M8 14h8" /><path d="M8 18h5" />
+  <path d="M 8.5 3 V 6" />
+  <path d="M 12 3 V 6" />
+  <path d="M 15.5 3 V 6" />
+  <path d="M 15.5 4.5 H 17.5 A 2 2 0 0 1 19.5 6.5 V 8" />
+  <path d="M 19.5 12 V 14" />
+  <path d="M 19.5 18 V 19 A 2 2 0 0 1 17.5 21 H 16.5" />
+  <path d="M 12.8 21 H 11.2" />
+  <path d="M 7.5 21 H 6.5 A 2 2 0 0 1 4.5 19 V 18" />
+  <path d="M 4.5 14 V 12" />
+  <path d="M 4.5 8 V 6.5 A 2 2 0 0 1 6.5 4.5 H 8.5" />
+  <path d="M 8.5 10.5 H 14.5" />
+  <path d="M 8.5 14 H 15.5" />
+  <path d="M 8.5 17.5 H 13" />
 </svg>
