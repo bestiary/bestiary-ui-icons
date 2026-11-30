@@ -1,3 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <path fill-rule="evenodd" d="M4 6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h1a3 3 0 0 1 6 0h7V8a2 2 0 0 0-2-2H4Zm2 3a1 1 0 0 1 1 1v1.3a1 1 0 1 1-2 0V10a1 1 0 0 1 1-1Zm4 0a1 1 0 0 1 1 1v1.3a1 1 0 1 1-2 0V10a1 1 0 0 1 1-1Zm4 0a1 1 0 0 1 1 1v3a1 1 0 1 1-2 0v-3a1 1 0 0 1 1-1Z" /><circle cx="8" cy="17" r="2.2" /><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M22 15v1a1 1 0 0 1-1 1H11" />
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M 5 5 H 15 A 3 3 0 0 1 18 8 V 17 H 12.37 A 4 4 0 0 0 4.63 17 H 4 A 2 2 0 0 1 2 15 V 8 A 3 3 0 0 1 5 5 Z M 7.35 9.2 L 7.35 10.8 A 0.85 0.85 0 0 1 5.65 10.8 L 5.65 9.2 A 0.85 0.85 0 0 1 7.35 9.2 Z M 10.85 9.2 L 10.85 10.8 A 0.85 0.85 0 0 1 9.15 10.8 L 9.15 9.2 A 0.85 0.85 0 0 1 10.85 9.2 Z M 14.35 9.2 L 14.35 12.2 A 0.85 0.85 0 0 1 12.65 12.2 L 12.65 9.2 A 0.85 0.85 0 0 1 14.35 9.2 Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 12.5 16 H 20 A 1 1 0 0 0 21 15 V 14" />
+  <circle fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" cx="8.5" cy="16" r="2" />
 </svg>

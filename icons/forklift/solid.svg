@@ -1,3 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <path d="M8 5a2 2 0 0 0-2 2v5h9v-1.2a2 2 0 0 0-.6-1.4l-3.8-3.8a2 2 0 0 0-1.4-.6H8Z" /><path d="M5 12a2 2 0 0 0-2 2v3.5a3 3 0 0 1 4.8.5h2.4a3 3 0 0 1 4.8-1V12H5Z" /><circle cx="5" cy="19" r="2.2" /><circle cx="13" cy="19" r="2.2" /><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16 2v17m-1 0h7" />
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M 7.5 5 H 9.6 A 2.8 2.8 0 0 1 11.6 5.8 L 13.9 8.2 A 2.8 2.8 0 0 1 14.6 10.1 V 16.18 A 3.8 3.8 0 0 0 8.8 17.72 A 3.8 3.8 0 0 0 2 17.32 V 14.2 A 2.8 2.8 0 0 1 4.8 11.4 H 5.0 V 7.5 A 2.5 2.5 0 0 1 7.5 5 Z M 7.5 7 H 9.4 A 0.8 0.8 0 0 1 10.0 7.25 L 12.4 9.7 A 0.8 0.8 0 0 1 12.6 10.25 V 11.4 H 7.0 V 7.5 A 0.5 0.5 0 0 1 7.5 7 Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 15.5 3 V 19.2 H 21" />
+  <circle fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" cx="5.3" cy="19.2" r="1.8" />
+  <circle fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" cx="12.3" cy="19.2" r="1.8" />
 </svg>
