@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <rect x="1.5" y="11" width="3" height="2" rx="1" />
-  <rect x="7.5" y="11" width="3" height="2" rx="1" />
-  <rect x="13.5" y="11" width="3" height="2" rx="1" />
-  <rect x="19.5" y="11" width="3" height="2" rx="1" />
-  <path d="M6.8 6.8a1.4 1.4 0 0 0 1 2.4h8.4a1.4 1.4 0 0 0 1-2.4L13 2.6a1.4 1.4 0 0 0-2 0L6.8 6.8Z" />
-  <path d="M6.8 17.2a1.4 1.4 0 0 1 1-2.4h8.4a1.4 1.4 0 0 1 1 2.4L13 21.4a1.4 1.4 0 0 1-2 0l-4.2-4.2Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 3 12 L 4.8 12" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 8.4 12 L 10.2 12" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 13.8 12 L 15.6 12" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 19.2 12 L 21 12" />
+  <path d="M 10.19 8.2 A 1.7 1.7 0 0 1 8.99 5.3 L 10.8 3.49 A 1.7 1.7 0 0 1 13.2 3.49 L 15.01 5.3 A 1.7 1.7 0 0 1 13.81 8.2 Z" />
+  <path d="M 13.81 15.8 A 1.7 1.7 0 0 1 15.01 18.7 L 13.2 20.51 A 1.7 1.7 0 0 1 10.8 20.51 L 8.99 18.7 A 1.7 1.7 0 0 1 10.19 15.8 Z" />
 </svg>

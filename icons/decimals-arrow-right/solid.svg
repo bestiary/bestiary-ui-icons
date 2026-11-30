@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <circle cx="3.2" cy="10.5" r="1.3" />
-  <path fill-rule="evenodd" clip-rule="evenodd" d="M8.5 2.2a3.3 3.3 0 0 0-3.3 3.3v3a3.3 3.3 0 1 0 6.6 0v-3a3.3 3.3 0 0 0-3.3-3.3Zm0 1.8A1.5 1.5 0 0 0 7 5.5v3a1.5 1.5 0 0 0 3 0v-3A1.5 1.5 0 0 0 8.5 4ZM17 2.2a3.3 3.3 0 0 0-3.3 3.3v3a3.3 3.3 0 1 0 6.6 0v-3A3.3 3.3 0 0 0 17 2.2Zm0 1.8a1.5 1.5 0 0 0-1.5 1.5v3a1.5 1.5 0 0 0 3 0v-3A1.5 1.5 0 0 0 17 4Z" />
-  <path d="M9 18a1 1 0 0 1 1-1h6.2v-1.6a.8.8 0 0 1 1.36-.56l2.9 2.8a.8.8 0 0 1 0 1.12l-2.9 2.8a.8.8 0 0 1-1.36-.56V19H10a1 1 0 0 1-1-1Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 3 10.5 H 3.01" />
+  <rect fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" x="6" y="3" width="5" height="8" rx="2.5" />
+  <rect fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" x="14.5" y="3" width="5" height="8" rx="2.5" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 10 18 H 17" />
+  <path d="M 16 15 A 1 1 0 0 1 17.71 14.29 L 20.71 17.29 A 1 1 0 0 1 20.71 18.71 L 17.71 21.71 A 1 1 0 0 1 16 21 Z" />
 </svg>

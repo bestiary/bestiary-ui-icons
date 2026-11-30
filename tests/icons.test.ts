@@ -19,7 +19,7 @@ describe('@bestiary-ui/icons (Vanilla JS)', () => {
     expect(svg.getAttribute('stroke-width')).toBe('2');
     expect(svg.getAttribute('stroke-linecap')).toBe('round');
     expect(svg.getAttribute('stroke-linejoin')).toBe('round');
-    expect(svg.getAttribute('class')).toBe('bicon bicon-home-outline custom-class');
+    expect(svg.getAttribute('class')).toBe('bicon bicon-house-outline custom-class');
     expect(svg.getAttribute('aria-hidden')).toBe('true');
     expect(svg.children.length).toBeGreaterThan(0);
   });
@@ -31,7 +31,7 @@ describe('@bestiary-ui/icons (Vanilla JS)', () => {
     expect(svg.getAttribute('stroke')).toBe('none');
     expect(svg.getAttribute('stroke-width')).toBeNull();
     expect(svg.getAttribute('strokeWidth')).toBeNull();
-    expect(svg.getAttribute('class')).toBe('bicon bicon-home-solid');
+    expect(svg.getAttribute('class')).toBe('bicon bicon-house-solid');
   });
 
   it('exports alias references identically', () => {
@@ -61,7 +61,7 @@ describe('@bestiary-ui/icons (Vanilla JS)', () => {
     expect(first.getAttribute('data-test')).toBe('123');
     expect(first.getAttribute('data-bicon')).toBeNull();
     expect(first.classList.contains('bicon')).toBe(true);
-    expect(first.classList.contains('bicon-home-outline')).toBe(true);
+    expect(first.classList.contains('bicon-house-outline')).toBe(true);
     expect(first.classList.contains('global-icon')).toBe(true);
     expect(first.classList.contains('nav-icon')).toBe(true);
 

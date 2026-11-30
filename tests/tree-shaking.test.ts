@@ -19,7 +19,7 @@ describe('Tree-shaking verification', () => {
     });
 
     const code = result.outputFiles[0]!.text;
-    expect(code).toContain('home-outline');
+    expect(code).toContain('house-outline');
     expect(code).not.toContain('arrow-right-solid');
     expect(code).not.toContain('search-solid');
   });
@@ -40,7 +40,7 @@ describe('Tree-shaking verification', () => {
     });
 
     const code = result.outputFiles[0]!.text;
-    expect(code).toContain('home-outline');
+    expect(code).toContain('house-outline');
     expect(code).not.toContain('arrow-right-solid');
     expect(code).not.toContain('search-solid');
   });

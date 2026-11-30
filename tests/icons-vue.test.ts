@@ -22,7 +22,7 @@ describe('@bestiary-ui/icons-vue', () => {
     expect(svg.attributes('stroke')).toBe('currentColor');
     expect(svg.attributes('stroke-width')).toBe('2');
     expect(svg.classes()).toContain('bicon');
-    expect(svg.classes()).toContain('bicon-home-outline');
+    expect(svg.classes()).toContain('bicon-house-outline');
   });
 
   it('supports size, color, strokeWidth, absoluteStrokeWidth, defaultClass, and a11y slot', () => {
@@ -51,7 +51,7 @@ describe('@bestiary-ui/icons-vue', () => {
     expect(svg.attributes('stroke-width')).toBe('1');
     expect(svg.attributes('aria-label')).toBe('Home');
     expect(svg.classes()).toContain('custom-bicon');
-    expect(svg.classes()).toContain('bicon-home-outline');
+    expect(svg.classes()).toContain('bicon-house-outline');
     expect(svg.classes()).toContain('extra-class');
     expect(svg.find('title').text()).toBe('Home Icon');
   });
@@ -72,12 +72,12 @@ describe('@bestiary-ui/icons-vue', () => {
     expect(svg.attributes('stroke-width')).toBeUndefined();
     expect(svg.attributes('stroke-linecap')).toBeUndefined();
     expect(svg.attributes('stroke-linejoin')).toBeUndefined();
-    expect(svg.classes()).toContain('bicon-home-solid');
+    expect(svg.classes()).toContain('bicon-house-solid');
   });
 
   it('supports aliases and base <Icon> component', () => {
     const aliasWrapper = mount(HouseOutline);
-    expect(aliasWrapper.find('svg').classes()).toContain('bicon-home-outline');
+    expect(aliasWrapper.find('svg').classes()).toContain('bicon-house-outline');
 
     const baseWrapper = mount(Icon, {
       props: {
@@ -109,7 +109,7 @@ describe('@bestiary-ui/icons-vue', () => {
     const svg = wrapper.find('svg');
     expect(svg.exists()).toBe(true);
     expect(svg.attributes('width')).toBe('28');
-    expect(svg.classes()).toContain('bicon-home-solid');
+    expect(svg.classes()).toContain('bicon-house-solid');
   });
 
   it('is SSR-compatible with vue/server-renderer', async () => {
@@ -120,8 +120,8 @@ describe('@bestiary-ui/icons-vue', () => {
     });
 
     const html = await renderToString(app);
-    expect(html).toContain('bicon-home-outline');
-    expect(html).toContain('bicon-home-solid');
+    expect(html).toContain('bicon-house-outline');
+    expect(html).toContain('bicon-house-solid');
     expect(html).toContain('fill="blue"');
   });
 });

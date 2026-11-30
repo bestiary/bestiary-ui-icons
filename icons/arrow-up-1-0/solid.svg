@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <path d="M7 20.8a1 1 0 0 1-1-1V8.2H3.8a.8.8 0 0 1-.56-1.36l3.2-3.4a.8.8 0 0 1 1.12 0l3.2 3.4a.8.8 0 0 1-.56 1.36H8v11.6a1 1 0 0 1-1 1Z" />
-  <path d="M15.2 3.2a.9.9 0 1 0 0 1.8h.9v4.2h-.9a.9.9 0 1 0 0 1.8h3.6a.9.9 0 1 0 0-1.8h-.9V4.1a.9.9 0 0 0-.9-.9h-1.8Z" />
-  <path fill-rule="evenodd" clip-rule="evenodd" d="M17 13.2a2.8 2.8 0 0 0-2.8 2.8v2a2.8 2.8 0 1 0 5.6 0v-2a2.8 2.8 0 0 0-2.8-2.8Zm0 1.8a1 1 0 0 0-1 1v2a1 1 0 1 0 2 0v-2a1 1 0 0 0-1-1Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 7 19.8 V 7.7" />
+  <path d="M 3.5 8.7 A 1 1 0 0 1 2.79 6.99 L 6.29 3.49 A 1 1 0 0 1 7.71 3.49 L 11.21 6.99 A 1 1 0 0 1 10.5 8.7 Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 17 10 V 4 H 15.2" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 15 10 H 19" />
+  <rect fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" x="15" y="14" width="4" height="6" rx="2" />
 </svg>
