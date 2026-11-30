@@ -1,4 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <path d="M5 2a3 3 0 0 0-3 3 1 1 0 1 0 2 0 1 1 0 0 1 1-1 1 1 0 1 0 0-2Zm4 0a1 1 0 1 0 0 2h1a1 1 0 1 0 0-2H9Zm5 0a1 1 0 1 0 0 2h1a1 1 0 1 0 0-2h-1Zm5 0a1 1 0 1 0 0 2 1 1 0 0 1 1 1 1 1 0 1 0 2 0 3 3 0 0 0-3-3ZM3 8a1 1 0 0 0-1 1v1a1 1 0 1 0 2 0V9a1 1 0 0 0-1-1Zm18 0a1 1 0 0 0-1 1v2a1 1 0 1 0 2 0V9a1 1 0 0 0-1-1ZM3 13a1 1 0 0 0-1 1v1a1 1 0 1 0 2 0v-1a1 1 0 0 0-1-1Zm0 5a1 1 0 0 0-1 1 3 3 0 0 0 3 3 1 1 0 1 0 0-2 1 1 0 0 1-1-1 1 1 0 0 0-1-1Zm6 2a1 1 0 1 0 0 2h2a1 1 0 1 0 0-2H9Z" />
-  <path d="M11.4 11.8a1.2 1.2 0 0 1 1.3-.3l9.2 3.6a1.1 1.1 0 0 1-.1 2.1l-3.2 1a.6.6 0 0 0-.4.4l-1 3.2a1.1 1.1 0 0 1-2.1.1l-3.8-9.2a1.2 1.2 0 0 1 .1-.9Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 5 3 A 2 2 0 0 0 3 5" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 19 3 A 2 2 0 0 1 21 5" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 5 21 A 2 2 0 0 1 3 19" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 9 3 H 10" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 14 3 H 15" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 9 21 H 11" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 3 9 V 10" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 3 14 V 15" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 21 9 V 11" />
+  <path d="M 11.27 12.58 A 1 1 0 0 1 12.58 11.27 L 20.98 14.67 A 1 1 0 0 1 20.93 16.54 L 17.68 17.68 L 16.54 20.93 A 1 1 0 0 1 14.67 20.98 Z" />
 </svg>
