@@ -1,4 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 1.2a.8.8 0 0 1 .8.8v.6a3.8 3.8 0 0 1 3 3.4v4.8l1.9 10.2h.8a1 1 0 1 1 0 2h-13a1 1 0 1 1 0-2h.8L8.2 10.8V6a3.8 3.8 0 0 1 3-3.4V2a.8.8 0 0 1 .8-.8ZM9.6 7.4v2.8h4.8V7.4H9.6Zm-.4 4.4-.5 2.8 5.8-2.8H9.2Zm-1 5.6-.4 2.4 7.7-4.4-.4-2.2-6.9 4.2Z" />
-  <path d="M2 8.2a.8.8 0 0 0 0 1.6h1.5a.8.8 0 0 0 0-1.6H2Zm18.5 0a.8.8 0 0 0 0 1.6H22a.8.8 0 0 0 0-1.6h-1.5ZM3 3.4a.8.8 0 0 0-.4 1.1l1.2.7a.8.8 0 1 0 .8-1.4L3.4 3.1a.8.8 0 0 0-.4.3Zm18 0a.8.8 0 0 0-.4-.3l-1.2.7a.8.8 0 1 0 .8 1.4l1.2-.7a.8.8 0 0 0-.4-1.1ZM3 14.4a.8.8 0 0 0 1.1.3l1.2-.7a.8.8 0 1 0-.8-1.4l-1.2.7a.8.8 0 0 0-.3 1.1Zm18 0a.8.8 0 0 0-.3-1.1l-1.2-.7a.8.8 0 1 0-.8 1.4l1.2.7a.8.8 0 0 0 1.1-.3Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 12 3.8 V 3" />
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M 12 2.8 A 3.8 3.8 0 0 1 15.8 6.6 V 10.9 L 17.5 21 H 6.5 L 8.2 10.9 V 6.6 A 3.8 3.8 0 0 1 12 2.8 Z M 10.2 7.6 A 0.5 0.5 0 0 0 9.7 8.1 V 9.7 A 0.5 0.5 0 0 0 10.2 10.2 H 13.8 A 0.5 0.5 0 0 0 14.3 9.7 V 8.1 A 0.5 0.5 0 0 0 13.8 7.6 Z M 9.4 14.8 L 14.7 11.9 L 15.0 13.7 L 9.1 16.9 Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 6 21 H 18" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 4.2 9 H 3" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 21 9 H 19.8" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 5 5.2 L 4 4.6" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 19 5.2 L 20 4.6" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 5 12.8 L 4 13.4" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 19 12.8 L 20 13.4" />
 </svg>
