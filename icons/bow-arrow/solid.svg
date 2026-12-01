@@ -1,3 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <path d="M7 14a1.7 1.7 0 0 0-1.2.5l-2.6 2.6a.5.5 0 0 0 .3.9H5a1 1 0 0 1 1 1v1.5a.5.5 0 0 0 .9.4l2.6-2.7A1.7 1.7 0 0 0 10 17v-2a1 1 0 0 0-1-1H7Z" /><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M17 3h4v4m-2.4 4.1a13 13 0 0 1 1 9 1.2 1.2 0 0 1-1.9.6L14 17M7 10 3.3 6.3a1.2 1.2 0 0 1 .6-1.9 13 13 0 0 1 9 1M9.7 14.3 21 3" />
+  <path d="M 7.0 13.2 H 9.0 A 1.8 1.8 0 0 1 10.8 15.0 V 17.0 A 2.6 2.6 0 0 1 10.0 18.8 L 7.45 21.35 A 1.15 1.15 0 0 1 5.35 20.55 V 18.65 H 3.45 A 1.15 1.15 0 0 1 2.65 16.55 L 5.2 14.0 A 2.6 2.6 0 0 1 7.0 13.2 Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 18.3 11.0 A 12.4 12.4 0 0 1 19.2 19.7 A 1.2 1.2 0 0 1 17.3 20.3 L 13.8 16.8" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 7.2 10.2 L 3.7 6.7 A 1.2 1.2 0 0 1 4.3 4.8 A 12.4 12.4 0 0 1 13.0 5.7" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 9.6 14.4 L 19 5" />
+  <path d="M 16.29 3.71 A 1 1 0 0 1 17 2 L 21 2 A 1 1 0 0 1 22 3 L 22 7 A 1 1 0 0 1 20.29 7.71 Z" />
 </svg>

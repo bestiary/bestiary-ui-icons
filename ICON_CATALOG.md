@@ -3429,30 +3429,30 @@
 
 | Іконка | Зроблено | Затверджено |
 | --- | :---: | :---: |
-| `award` | ✅ | ⬜ |
-| `ball-wave` | ✅ | ⬜ |
-| `biceps-flexed` | ✅ | ⬜ |
-| `bow-arrow` | ✅ | ⬜ |
-| `cap` | ✅ | ⬜ |
-| `circle-gauge` | ✅ | ⬜ |
-| `circle-star` | ✅ | ⬜ |
-| `dumbbell` | ✅ | ⬜ |
-| `fishing-hook` | ✅ | ⬜ |
-| `fishing-rod` | ✅ | ⬜ |
-| `hand-fist` | ✅ | ⬜ |
-| `hiking-stick` | ✅ | ⬜ |
-| `hockey-stick` | ✅ | ⬜ |
-| `jacket` | ✅ | ⬜ |
-| `kayak` | ✅ | ⬜ |
-| `medal` | ✅ | ⬜ |
-| `podium` | ✅ | ⬜ |
-| `rugby-ball` | ✅ | ⬜ |
-| `sport-shoe` | ✅ | ⬜ |
-| `square-star` | ✅ | ⬜ |
-| `trophy` | ✅ | ⬜ |
-| `volleyball` | ✅ | ⬜ |
-| `waves-ladder` | ✅ | ⬜ |
-| `whistle` | ✅ | ⬜ |
+| `award` | ✅ | ✅ |
+| `ball-wave` | ✅ | ✅ |
+| `biceps-flexed` | ✅ | ✅ |
+| `bow-arrow` | ✅ | ✅ |
+| `cap` | ✅ | ✅ |
+| `circle-gauge` | ✅ | ✅ |
+| `circle-star` | ✅ | ✅ |
+| `dumbbell` | ✅ | ✅ |
+| `fishing-hook` | ✅ | ✅ |
+| `fishing-rod` | ✅ | ✅ |
+| `hand-fist` | ✅ | ✅ |
+| `hiking-stick` | ✅ | ✅ |
+| `hockey-stick` | ✅ | ✅ |
+| `jacket` | ✅ | ✅ |
+| `kayak` | ✅ | ✅ |
+| `medal` | ✅ | ✅ |
+| `podium` | ✅ | ✅ |
+| `rugby-ball` | ✅ | ✅ |
+| `sport-shoe` | ✅ | ✅ |
+| `square-star` | ✅ | ✅ |
+| `trophy` | ✅ | ✅ |
+| `volleyball` | ✅ | ✅ |
+| `waves-ladder` | ✅ | ✅ |
+| `whistle` | ✅ | ✅ |
 
 ## sustainability (23/23)
 
