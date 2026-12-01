@@ -3458,29 +3458,29 @@
 
 | Іконка | Зроблено | Затверджено |
 | --- | :---: | :---: |
-| `dam` | ✅ | ⬜ |
-| `flower` | ✅ | ⬜ |
-| `flower-2` | ✅ | ⬜ |
-| `house-plug` | ✅ | ⬜ |
-| `leaf` | ✅ | ⬜ |
-| `leafy-green` | ✅ | ⬜ |
-| `recycle` | ✅ | ⬜ |
-| `solar-panel` | ✅ | ⬜ |
-| `sprout` | ✅ | ⬜ |
-| `sun` | ✅ | ⬜ |
-| `tractor` | ✅ | ⬜ |
-| `tree-deciduous` | ✅ | ⬜ |
-| `tree-palm` | ✅ | ⬜ |
-| `tree-pine` | ✅ | ⬜ |
-| `trees` | ✅ | ⬜ |
-| `utility-pole` | ✅ | ⬜ |
-| `vegan` | ✅ | ⬜ |
-| `waves-arrow-down` | ✅ | ⬜ |
-| `waves-arrow-up` | ✅ | ⬜ |
-| `waves-horizontal` | ✅ | ⬜ |
-| `wind` | ✅ | ⬜ |
-| `wind-arrow-down` | ✅ | ⬜ |
-| `wind-arrow-up` | ✅ | ⬜ |
+| `dam` | ✅ | ✅ |
+| `flower` | ✅ | ✅ |
+| `flower-2` | ✅ | ✅ |
+| `house-plug` | ✅ | ✅ |
+| `leaf` | ✅ | ✅ |
+| `leafy-green` | ✅ | ✅ |
+| `recycle` | ✅ | ✅ |
+| `solar-panel` | ✅ | ✅ |
+| `sprout` | ✅ | ✅ |
+| `sun` | ✅ | ✅ |
+| `tractor` | ✅ | ✅ |
+| `tree-deciduous` | ✅ | ✅ |
+| `tree-palm` | ✅ | ✅ |
+| `tree-pine` | ✅ | ✅ |
+| `trees` | ✅ | ✅ |
+| `utility-pole` | ✅ | ✅ |
+| `vegan` | ✅ | ✅ |
+| `waves-arrow-down` | ✅ | ✅ |
+| `waves-arrow-up` | ✅ | ✅ |
+| `waves-horizontal` | ✅ | ✅ |
+| `wind` | ✅ | ✅ |
+| `wind-arrow-down` | ✅ | ✅ |
+| `wind-arrow-up` | ✅ | ✅ |
 
 ## text (260/260)
 
