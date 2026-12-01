@@ -2924,27 +2924,27 @@
 
 | Іконка | Зроблено | Затверджено |
 | --- | :---: | :---: |
-| `baby` | ✅ | ⬜ |
-| `circle-person-arms-spread` | ✅ | ⬜ |
-| `folder-users` | ✅ | ⬜ |
-| `hand-platter` | ✅ | ⬜ |
-| `mars` | ✅ | ⬜ |
-| `mars-stroke` | ✅ | ⬜ |
-| `non-binary` | ✅ | ⬜ |
-| `person-standing` | ✅ | ⬜ |
-| `smartphone-user-round` | ✅ | ⬜ |
-| `transgender` | ✅ | ⬜ |
-| `user-group` | ✅ | ⬜ |
-| `user-round-arrow-left` | ✅ | ⬜ |
-| `user-round-clock` | ✅ | ⬜ |
-| `user-round-group` | ✅ | ⬜ |
-| `user-shield` | ✅ | ⬜ |
-| `users` | ✅ | ⬜ |
-| `users-collaboration` | ✅ | ⬜ |
-| `users-round` | ✅ | ⬜ |
-| `users-round-collaboration` | ✅ | ⬜ |
-| `venus` | ✅ | ⬜ |
-| `venus-and-mars` | ✅ | ⬜ |
+| `baby` | ✅ | ✅ |
+| `circle-person-arms-spread` | ✅ | ✅ |
+| `folder-users` | ✅ | ✅ |
+| `hand-platter` | ✅ | ✅ |
+| `mars` | ✅ | ✅ |
+| `mars-stroke` | ✅ | ✅ |
+| `non-binary` | ✅ | ✅ |
+| `person-standing` | ✅ | ✅ |
+| `smartphone-user-round` | ✅ | ✅ |
+| `transgender` | ✅ | ✅ |
+| `user-group` | ✅ | ✅ |
+| `user-round-arrow-left` | ✅ | ✅ |
+| `user-round-clock` | ✅ | ✅ |
+| `user-round-group` | ✅ | ✅ |
+| `user-shield` | ✅ | ✅ |
+| `users` | ✅ | ✅ |
+| `users-collaboration` | ✅ | ✅ |
+| `users-round` | ✅ | ✅ |
+| `users-round-collaboration` | ✅ | ✅ |
+| `venus` | ✅ | ✅ |
+| `venus-and-mars` | ✅ | ✅ |
 
 ## photography (80/80)
 
