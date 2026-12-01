@@ -1,3 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <path d="M7.9 2.55a1 1 0 0 0-1.79.9l.85 1.7-.76-.15a1 1 0 1 0-.4 1.96l2.53.5L9.1 9H6.2l-.38-.5A1 1 0 0 0 4 9.2l.48.8H2a1 1 0 1 0 0 2h2.48L4 12.8a1 1 0 0 0 1.7.7l.5-.5h2.9l-.77 1.54-2.53.5a1 1 0 1 0 .4 1.96l.76-.15-.85 1.7a1 1 0 0 0 1.78.9l1.36-2.72L10 15.2l.73 1.46-1.36 2.72a1 1 0 0 0 1.78.9l.85-1.7.85 1.7a1 1 0 0 0 1.78-.9l-1.36-2.72L14 15.2l.75 1.5 1.36 2.72a1 1 0 0 0 1.78-.9l-.85-1.7.76.15a1 1 0 1 0 .4-1.96l-2.53-.5L14.9 13h2.9l.5.5a1 1 0 0 0 1.7-.7l-.48-.8H22a1 1 0 1 0 0-2h-2.48l.48-.8a1 1 0 0 0-1.7-.7l-.5.5h-2.9l.77-1.54 2.53-.5a1 1 0 1 0-.4-1.96l-.76.15.85-1.7a1 1 0 0 0-1.78-.9l-1.36 2.72L14 8.8l-.73-1.46 1.36-2.72a1 1 0 0 0-1.78-.9l-.85 1.7-.85-1.7a1 1 0 0 0-1.78.9l1.36 2.72L10 8.8l-.75-1.5-1.35-2.75Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 3 12 L 21 12" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 7.5 4.21 L 16.5 19.79" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 16.5 4.21 L 7.5 19.79" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 19.76 13.51 L 18.3 12 L 19.76 10.49" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 14.57 19.47 L 15.15 17.46 L 17.19 17.96" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 6.81 17.96 L 8.85 17.46 L 9.43 19.47" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 4.24 10.49 L 5.7 12 L 4.24 13.51" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 9.43 4.53 L 8.85 6.54 L 6.81 6.04" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 17.19 6.04 L 15.15 6.54 L 14.57 4.53" />
 </svg>
