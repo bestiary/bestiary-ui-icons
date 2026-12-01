@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <circle cx="10" cy="3" r="1" />
-  <circle cx="14" cy="2" r="1" />
-  <path d="M22.24 3.03a1 1 0 0 0-1.21-.73l-20 5a1 1 0 0 0 .48 1.94L11 6.87V11H7a4 4 0 0 0-4 4v4a4 4 0 0 0 4 4h10a4 4 0 0 0 4-4v-4a4 4 0 0 0-4-4h-4V6.37l8.51-2.13a1 1 0 0 0 .73-1.21ZM8 13v3H5v-1a2 2 0 0 1 2-2h1Zm2 0h4v3h-4v-3Zm6 0h1a2 2 0 0 1 2 2v1h-3v-3Z" />
+  <circle cx="10" cy="4" r="1" />
+  <circle cx="14" cy="3" r="1" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 3 9.4 L 21 5" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 12 7.2 L 12 11.4" />
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M 7.4 10.4 H 16.6 A 3.4 3.4 0 0 1 20 13.8 V 18.6 A 3.4 3.4 0 0 1 16.6 22 H 7.4 A 3.4 3.4 0 0 1 4 18.6 V 13.8 A 3.4 3.4 0 0 1 7.4 10.4 Z M 6.7 12.2 H 8 A 0.9 0.9 0 0 1 8.9 13.1 V 15.1 A 0.9 0.9 0 0 1 8 16 H 6.7 A 0.9 0.9 0 0 1 5.8 15.1 V 13.1 A 0.9 0.9 0 0 1 6.7 12.2 Z M 11 12.2 H 13 A 0.7 0.7 0 0 1 13.7 12.9 V 15.3 A 0.7 0.7 0 0 1 13 16 H 11 A 0.7 0.7 0 0 1 10.3 15.3 V 12.9 A 0.7 0.7 0 0 1 11 12.2 Z M 16 12.2 H 17.3 A 0.9 0.9 0 0 1 18.2 13.1 V 15.1 A 0.9 0.9 0 0 1 17.3 16 H 16 A 0.9 0.9 0 0 1 15.1 15.1 V 13.1 A 0.9 0.9 0 0 1 16 12.2 Z" />
 </svg>

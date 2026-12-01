@@ -1,4 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 1a9 9 0 0 0-9 9c0 5.56 5.95 11.12 7.81 12.63a2 2 0 0 0 2.38 0l.81-.73v-3.9a3 3 0 0 1 2-2.83h3.95c.68-1.37 1.05-2.77 1.05-4.17a9 9 0 0 0-9-9Zm0 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" />
-  <path d="M16 17a1 1 0 1 0 0 2h6a1 1 0 1 0 0-2h-6Z" />
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M 2.4 9.8 A 7.8 7.8 0 0 1 18 9.8 C 18 11.59 17.11 13.21 15.97 14.7 A 3.65 3.65 0 0 0 13.39 17.67 C 12.34 18.83 11.45 19.89 11.16 20.88 A 1 1 0 0 1 9.24 20.88 C 8.38 17.98 2.4 14.43 2.4 9.8 Z M 7.6 9.8 A 2.6 2.6 0 1 0 12.8 9.8 A 2.6 2.6 0 1 0 7.6 9.8 Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 15.2 18.2 L 20.8 18.2" />
 </svg>

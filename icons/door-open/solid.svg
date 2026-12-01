@@ -1,3 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <path fill-rule="evenodd" d="M11.2 2a1 1 0 0 0-1.2 1v18a1 1 0 0 0 1.1 1l7.9-1V5a2 2 0 0 0-1.7-2l-6.1-1ZM14 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" /><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10 3H7a2 2 0 0 0-2 2v16m5 0H2m20 0h-3" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 9.6 4.4 H 7.2 A 1.4 1.4 0 0 0 5.8 5.8 V 21" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 3 21 L 10.4 21" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 17.8 21 L 21 21" />
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M 9.4 4.09 A 1.9 1.9 0 0 1 11.65 2.22 L 17.25 3.28 A 1.9 1.9 0 0 1 18.8 5.15 L 18.8 19.75 A 1.9 1.9 0 0 1 17 21.64 L 11.4 21.95 A 1.9 1.9 0 0 1 9.4 20.05 Z M 12.45 12.2 A 1.15 1.15 0 1 0 14.75 12.2 A 1.15 1.15 0 1 0 12.45 12.2 Z" />
 </svg>

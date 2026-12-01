@@ -1,4 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <path d="M12 2a10 10 0 0 0-6.67 17.44 1 1 0 1 0 1.34-1.48 8 8 0 1 1 10.66 0 1 1 0 1 0 1.34 1.48A10 10 0 0 0 12 2Z" />
-  <path d="M12 9a3 3 0 0 0-2.72 4.26l-2.06 1.19a1 1 0 1 0 1 1.73l1.46-.84L7.7 21H7a1 1 0 1 0 0 2h10a1 1 0 1 0 0-2h-.7l-1.98-5.66 1.46.84a1 1 0 1 0 1-1.73l-2.06-1.19A3 3 0 0 0 13 9.17V4a1 1 0 1 0-2 0v5.17Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 8.08 17.78 A 7.4 7.4 0 1 1 15.92 17.78" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 12 9.5 L 12 3" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 13.73 10.5 L 19.36 7.25" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 13.73 12.5 L 19.36 15.75" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 10.27 12.5 L 4.64 15.75" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 10.27 10.5 L 4.64 7.25" />
+  <circle cx="12" cy="11.5" r="3" />
+  <path d="M 12 12.5 L 15.8 21.5 H 8.2 Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 7.2 21 L 16.8 21" />
 </svg>
