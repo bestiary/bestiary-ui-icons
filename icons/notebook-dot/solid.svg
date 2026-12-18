@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <circle cx="18" cy="5" r="4" />
-  <path d="M6 1a3 3 0 0 0-3 3v1H2a1 1 0 1 0 0 2h1v2H2a1 1 0 1 0 0 2h1v2H2a1 1 0 1 0 0 2h1v2H2a1 1 0 1 0 0 2h1v1a3 3 0 0 0 3 3h9V11.2a6 6 0 0 1-2.55-10.2H6Z" />
-  <path d="M17 11.9V23h1a3 3 0 0 0 3-3v-8.8a6 6 0 0 1-4 .7Z" />
+  <path d="M 7.5 2 H 15.14 A 4.85 4.85 0 0 0 15.7 9.46 V 22 H 7.5 A 3 3 0 0 1 4.5 19 V 5 A 3 3 0 0 1 7.5 2 Z" />
+  <path d="M 17.3 10.2 A 4.85 4.85 0 0 0 21.5 9.31 V 19 A 3 3 0 0 1 18.5 22 H 17.3 Z" />
+  <circle cx="18.5" cy="5.5" r="3.5" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 3.5 6.5 H 5.5 M 3.5 10.2 H 5.5 M 3.5 13.8 H 5.5 M 3.5 17.5 H 5.5" />
 </svg>
