@@ -1,3 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10 3H8m1-1v2m3.5 7.5L22 2m-2 11v4m2-2h-4M4 5v4m2-2H2" /><path d="M9.6 10.4a1.2 1.2 0 0 1 1.8 0l2.2 2.2a1.2 1.2 0 0 1 0 1.8l-1.5 1.5c1 .7 2 1.1 2.9 1.1v1c0 2.2-2.2 4-5 4H6.5a4.5 4.5 0 0 1 0-9l.5.1 2.6-2.7Z" />
+  <line fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" x1="12.9" y1="11.1" x2="21" y2="3" />
+  <path d="M 10.39 10.21 A 1.7 1.7 0 0 1 12.8 10.21 L 13.79 11.2 A 1.7 1.7 0 0 1 13.79 13.61 L 14.07 13.32 A 1.7 1.7 0 0 1 11.67 13.32 L 10.68 12.33 A 1.7 1.7 0 0 1 10.68 9.93 Z" />
+  <path fill-rule="evenodd" d="M 7 21.8 A 4.9 4.9 0 1 1 7 12 C 11.3 12 11.5 16.1 15.4 16.1 A 0.9 0.9 0 0 1 16.0 17.1 C 15.9 19.8 13.4 21.8 10.2 21.8 Z M 10.3 18.75 A 0.75 0.75 0 0 1 10.3 20.25 A 3.25 3.25 0 0 1 7.05 17 A 0.75 0.75 0 0 1 8.55 17 A 1.75 1.75 0 0 0 10.3 18.75 Z" />
+  <line fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" x1="5" y1="5.1" x2="5" y2="8.5" />
+  <line fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" x1="3.3" y1="6.8" x2="6.7" y2="6.8" />
+  <line fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" x1="9.6" y1="3.1" x2="9.6" y2="4.9" />
+  <line fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" x1="8.7" y1="4" x2="10.5" y2="4" />
+  <line fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" x1="19.2" y1="14.6" x2="19.2" y2="17.8" />
+  <line fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" x1="17.6" y1="16.2" x2="20.8" y2="16.2" />
 </svg>

@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <circle cx="12" cy="5" r="2" />
-  <path d="m3 21 8-14.3" />
-  <path d="m13 6.7 1.9 3.5" />
-  <path d="m21 21-2.2-3.8" />
-  <path d="M19.1 12a10 10 0 0 1-14.2 0" />
+  <path d="M 3 21 L 11.02 6.74" />
+  <path d="M 21 21 L 12.98 6.74" />
+  <path d="M 19.23 13.03 A 10.8 10.8 0 0 1 4.77 13.03" />
 </svg>
