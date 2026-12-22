@@ -1,0 +1,15 @@
+{
+  "name": "receipt-ukrainian-hryvnia",
+  "categories": [
+    "$extends:receipt"
+  ],
+  "tags": [
+    "$extends:receipt",
+    "₴",
+    "uah",
+    "hryvnia",
+    "ukrainian"
+  ],
+  "aliases": [],
+  "deprecated": false
+}

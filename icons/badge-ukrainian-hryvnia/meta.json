@@ -1,0 +1,22 @@
+{
+  "name": "badge-ukrainian-hryvnia",
+  "categories": [
+    "shopping",
+    "finance"
+  ],
+  "tags": [
+    "$group:currency",
+    "discount",
+    "offer",
+    "sale",
+    "voucher",
+    "tag",
+    "marketing",
+    "₴",
+    "uah",
+    "hryvnia",
+    "ukrainian"
+  ],
+  "aliases": [],
+  "deprecated": false
+}
