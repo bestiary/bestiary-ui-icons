@@ -1,3 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <rect width="18" height="14" x="3" y="3" rx="2" /><rect x="3.5" y="19.5" width="2.5" height="2.5" rx="0.8" /><rect x="8.5" y="19.5" width="2.5" height="2.5" rx="0.8" /><rect x="13.5" y="19.5" width="2.5" height="2.5" rx="0.8" /><rect x="18.5" y="19.5" width="2.5" height="2.5" rx="0.8" />
+  <rect x="2" y="2" width="20" height="15" rx="3" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 4 20.5 H 5" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 9 20.5 H 10" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 14 20.5 H 15" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 19 20.5 H 20" />
 </svg>

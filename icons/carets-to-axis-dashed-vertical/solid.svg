@@ -1,3 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <path d="M12 1a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0V2a1 1 0 0 1 1-1Zm0 6a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0V8a1 1 0 0 1 1-1Zm0 6a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1Zm0 6a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1ZM1.5 8a1.5 1.5 0 0 1 2.6-1.1l4 4a1.5 1.5 0 0 1 0 2.2l-4 4A1.5 1.5 0 0 1 1.5 16V8Zm14.4 3a1.5 1.5 0 0 1 0 2.2l-4 4A1.5 1.5 0 0 1 22.5 16V8a1.5 1.5 0 0 1-2.6-1.1l-4 4Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 12 3 L 12 4.8" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 12 8.4 L 12 10.2" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 12 13.8 L 12 15.6" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 12 19.2 L 12 21" />
+  <path d="M 7.81 11.29 A 1 1 0 0 1 7.81 12.71 L 4.41 16.11 A 1 1 0 0 1 2.7 15.4 L 2.7 8.6 A 1 1 0 0 1 4.41 7.89 Z" />
+  <path d="M 19.59 7.89 A 1 1 0 0 1 21.3 8.6 L 21.3 15.4 A 1 1 0 0 1 19.59 16.11 L 16.19 12.71 A 1 1 0 0 1 16.19 11.29 Z" />
 </svg>
