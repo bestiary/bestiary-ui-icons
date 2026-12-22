@@ -1,11 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
   <path d="M 2.0 3.0 A 1 1 0 0 1 3.0 2.0 H 6.5 A 1 1 0 0 1 7.5 3.0 A 4.5 4.5 0 0 1 3.0 7.5 A 1 1 0 0 1 2.0 6.5 Z" />
-  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 9.8 3.0 H 11.4" />
-  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 3.0 9.8 V 11.4" />
-  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 7.7 7.7 L 9.0 9.0" />
-  <path d="M 6.85 13.41 A 1.5 1.5 0 0 1 8.23 12.5 L 13.46 12.5 A 0.35 0.35 0 0 1 13.78 12.99 L 12.34 16.36 A 0.35 0.35 0 0 1 12.02 16.57 L 6.03 16.57 A 0.35 0.35 0 0 1 5.71 16.08 Z" />
-  <path d="M 15.38 12.71 A 0.35 0.35 0 0 1 15.7 12.5 L 20.23 12.5 A 1.32 1.32 0 0 1 21.44 14.33 L 20.57 16.36 A 0.35 0.35 0 0 1 20.25 16.57 L 14.26 16.57 A 0.35 0.35 0 0 1 13.94 16.08 Z" />
-  <path d="M 4.83 18.14 A 0.35 0.35 0 0 1 5.15 17.93 L 11.14 17.93 A 0.35 0.35 0 0 1 11.46 18.42 L 10.02 21.79 A 0.35 0.35 0 0 1 9.7 22 L 5.17 22 A 1.32 1.32 0 0 1 3.96 20.17 Z" />
-  <path d="M 13.06 18.14 A 0.35 0.35 0 0 1 13.38 17.93 L 19.37 17.93 A 0.35 0.35 0 0 1 19.69 18.42 L 18.55 21.09 A 1.5 1.5 0 0 1 17.17 22 L 11.94 22 A 0.35 0.35 0 0 1 11.62 21.51 Z" />
-  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 19.1 17.25 L 21.0 21.0" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 9.8 3.0 H 11.4 M 3.0 9.8 V 11.4 M 7.7 7.7 L 9.0 9.0 M 19.1 17.25 L 21.0 21.0" />
+  <path d="M 6.69 13.78 A 2.1 2.1 0 0 1 8.63 12.5 H 13.68 A 0.35 0.35 0 0 1 14.0 12.99 L 12.48 16.55 H 5.51 Z" />
+  <path d="M 15.46 12.5 H 19.03 A 2.1 2.1 0 0 1 20.97 15.42 L 20.49 16.55 H 13.73 Z" />
+  <path d="M 4.94 17.9 H 11.91 L 10.16 22 H 6.37 A 2.1 2.1 0 0 1 4.43 19.08 Z" />
+  <path d="M 13.16 17.9 H 19.91 L 18.71 20.72 A 2.1 2.1 0 0 1 16.77 22 H 11.41 Z" />
 </svg>
