@@ -1,3 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <path d="M10.8 5.1a7 7 0 0 1 8.1 8.1l-8.1-8.1Z" /><path d="M7.1 7.1 17 17a7 7 0 0 1-9.9-9.9Z" /><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m2 2 20 20M12 2v3m0 14v3M2 12h3m14 0h3m-5.5-7.8-1 1.7m-7 12.2-1 1.7m12.3-10.6-1.7 1M5.9 15.5l-1.7 1m11.3 1.6 1 1.7" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 17.8 12 L 21 12" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 12 17.8 L 12 21" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 7.9 16.1 L 5.64 18.36" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 6.2 12 L 3 12" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 12 6.2 L 12 3" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 16.1 7.9 L 18.36 5.64" />
+  <path d="M 9.24 5.79 A 6.8 6.8 0 0 1 18.21 14.76 Z" />
+  <path d="M 14.76 18.21 A 6.8 6.8 0 0 1 5.79 9.24 Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 3 3 L 21 21" />
 </svg>
