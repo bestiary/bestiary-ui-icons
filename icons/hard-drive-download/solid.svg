@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <path d="M12 1a1 1 0 0 1 1 1v5.6l2.3-2.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L11 7.6V2a1 1 0 0 1 1-1Z" />
-  <path fill-rule="evenodd" clip-rule="evenodd" d="M4 13.2A2.8 2.8 0 0 0 1.2 16v4A2.8 2.8 0 0 0 4 22.8h16a2.8 2.8 0 0 0 2.8-2.8v-4A2.8 2.8 0 0 0 20 13.2H4Zm2 3.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4Zm4 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 12 3 V 7.0" />
+  <path d="M 7.79 7.51 A 1 1 0 0 1 8.5 5.8 L 15.5 5.8 A 1 1 0 0 1 16.21 7.51 L 12.71 11.01 A 1 1 0 0 1 11.29 11.01 Z" />
+  <path fill-rule="evenodd" d="M 5 12.5 H 19 A 3 3 0 0 1 22 15.5 V 19 A 3 3 0 0 1 19 22 H 5 A 3 3 0 0 1 2 19 V 15.5 A 3 3 0 0 1 5 12.5 Z M 7 16.15 A 1.1 1.1 0 1 0 7 18.35 A 1.1 1.1 0 1 0 7 16.15 Z M 11 16.15 A 1.1 1.1 0 1 0 11 18.35 A 1.1 1.1 0 1 0 11 16.15 Z" />
 </svg>
