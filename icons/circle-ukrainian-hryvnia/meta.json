@@ -1,0 +1,15 @@
+{
+  "name": "circle-ukrainian-hryvnia",
+  "categories": [
+    "finance"
+  ],
+  "tags": [
+    "$group:currency",
+    "₴",
+    "uah",
+    "hryvnia",
+    "ukrainian"
+  ],
+  "aliases": [],
+  "deprecated": false
+}
