@@ -1,4 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <path fill-rule="evenodd" clip-rule="evenodd" d="M4 3.2A2.8 2.8 0 0 0 1.2 6v12A2.8 2.8 0 0 0 4 20.8h10a4.5 4.5 0 0 1 8.8-1V6A2.8 2.8 0 0 0 20 3.2H4ZM3.2 8V6A.8.8 0 0 1 4 5.2h9V8H3.2ZM15 5.2h2V8h-2V5.2Zm4 0h1a.8.8 0 0 1 .8.8v2H19V5.2Z" />
-  <path d="M19 13.5a1 1 0 0 1 1 1V16h1.5a1 1 0 1 1 0 2H20v1.5a1 1 0 1 1-2 0V18h-1.5a1 1 0 1 1 0-2H18v-1.5a1 1 0 0 1 1-1Z" />
+  <path d="M 5 4 H 6.7 V 8.2 H 2 V 7 A 3 3 0 0 1 5 4 Z" />
+  <path d="M 8.3 4 H 11.2 V 8.2 H 8.3 V 4 Z" />
+  <path d="M 12.8 4 H 19 A 3 3 0 0 1 22 7 V 8.2 H 12.8 V 4 Z" />
+  <path d="M 2 9.8 H 22 V 14.5 A 0.6 0.6 0 0 1 21.4 15.1 H 21.42 A 0.55 0.55 0 0 1 20.87 14.63 A 2.4 2.4 0 0 0 16.12 14.66 A 0.55 0.55 0 0 1 15.66 15.12 A 2.4 2.4 0 0 0 14.2 19.09 A 0.55 0.55 0 0 1 13.79 20 H 5 A 3 3 0 0 1 2 17 Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 16 17.5 H 21" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 18.5 15 V 20" />
 </svg>
