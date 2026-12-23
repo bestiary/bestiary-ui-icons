@@ -1,3 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <path d="M7 2h10l-1 11H8L7 2Z" /><path fill-rule="evenodd" d="M8 14a2 2 0 0 0-2 1.6l-1 5.2A1 1 0 0 0 6 22h12a1 1 0 0 0 1-1.2l-1-5.2A2 2 0 0 0 16 14H8Zm4 5a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" /><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M19 2H5a2 2 0 0 0-2 2v5a2 2 0 0 0 .7 1.5" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 18 3 H 6 A 1.8 1.8 0 0 0 4.2 4.8 V 8.5 A 1.8 1.8 0 0 0 5.0 10.0" />
+  <path fill-rule="evenodd" d="M 6.5 3.5 H 17.5 L 16.6 12.1 A 0.5 0.5 0 0 1 16.1 12.6 H 7.9 A 0.5 0.5 0 0 1 7.4 12.1 Z M 8.8 8.3 A 4.5 4.5 0 0 0 12 7.7 A 4.5 4.5 0 0 1 15.2 7.1 A 0.7 0.7 0 0 1 15.5 8.4 A 4.5 4.5 0 0 0 12 9.1 A 4.5 4.5 0 0 1 8.5 9.6 A 0.7 0.7 0 0 1 8.8 8.3 Z" />
+  <path fill-rule="evenodd" d="M 7.1 14.97 A 1.8 1.8 0 0 1 8.87 13.5 L 15.13 13.5 A 1.8 1.8 0 0 1 16.9 14.97 L 17.81 19.87 A 1.8 1.8 0 0 1 16.04 22 L 7.96 22 A 1.8 1.8 0 0 1 6.19 19.87 Z M 13.05 18 A 1.05 1.05 0 1 0 10.95 18 A 1.05 1.05 0 1 0 13.05 18 Z" />
 </svg>
