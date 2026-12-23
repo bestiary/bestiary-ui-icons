@@ -1,3 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M10.2 3.2A10 10 0 0 0 2 13a2 2 0 0 0 4 0v-1a2 2 0 0 1 4 0v4a2 2 0 0 0 4 0v-4a2 2 0 0 1 4 0v1a2 2 0 0 0 4 0 10 10 0 0 0-8.2-9.8" /><path d="M20.8 14.9a9 9 0 0 1-17.6 0" /><circle cx="12" cy="4" r="2" />
+  <circle cx="12" cy="4.6" r="1.6" />
+  <path d="M 10.41 4.76 A 8.2 8.2 0 0 0 3.8 12.8 A 1.7 1.7 0 0 0 7.2 12.8 V 12.2 A 1.55 1.55 0 0 1 10.3 12.2 V 15.2 A 1.7 1.7 0 0 0 13.7 15.2 V 12.2 A 1.55 1.55 0 0 1 16.8 12.2 V 12.8 A 1.7 1.7 0 0 0 20.2 12.8 A 8.2 8.2 0 0 0 13.59 4.76" />
+  <path d="M 19.95 14.8 A 8.2 8.2 0 0 1 4.05 14.8" />
 </svg>
