@@ -9,5 +9,5 @@
   <path d="M 3 14 V 15" />
   <path d="M 21 9 V 10" />
   <circle cx="16.8" cy="16.8" r="2.8" />
-  <path d="M 21 21 L 19 19" />
+  <path d="M 21 21 L 18.8 18.8" />
 </svg>
