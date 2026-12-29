@@ -13,11 +13,11 @@ const schemaPath = path.join(rootDir, 'tools', 'icon-meta.schema.json');
 
 const validation = validateIconsDirectory(iconsDir, schemaPath);
 if (!validation.valid) {
-  console.error(`Icon validation failed with ${validation.issues.length} issue(s):\n`);
-  for (const issue of validation.issues) {
-    console.error(`  [${issue.icon}/${issue.file}] ${issue.message}`);
-  }
-  process.exit(1);
+    console.error(`Icon validation failed with ${validation.issues.length} issue(s):\n`);
+    for (const issue of validation.issues) {
+        console.error(`  [${issue.icon}/${issue.file}] ${issue.message}`);
+    }
+    process.exit(1);
 }
 
 const processed = loadAndProcessIcons(iconsDir);

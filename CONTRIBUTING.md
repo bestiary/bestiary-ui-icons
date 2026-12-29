@@ -47,30 +47,32 @@ pnpm dev:preview
 Для кожної іконки з іменем `<kebab-name>` у папці `icons/<kebab-name>/` мають бути 3 файли:
 
 1. **`outline.svg`**
-   - Кореневий `<svg>`: `xmlns="http://www.w3.org/2000/svg"`, `viewBox="0 0 24 24"`, **без** `width` та `height`.
-   - Обов'язкові атрибути: `fill="none"`, `stroke="currentColor"`, `stroke-width="2"`, `stroke-linecap="round"`, `stroke-linejoin="round"`.
+    - Кореневий `<svg>`: `xmlns="http://www.w3.org/2000/svg"`, `viewBox="0 0 24 24"`, **без** `width` та `height`.
+    - Обов'язкові атрибути: `fill="none"`, `stroke="currentColor"`, `stroke-width="2"`, `stroke-linecap="round"`, `stroke-linejoin="round"`.
 2. **`solid.svg`**
-   - Кореневий `<svg>`: `xmlns="http://www.w3.org/2000/svg"`, `viewBox="0 0 24 24"`, **без** `width` та `height`.
-   - Обов'язкові атрибути: `fill="currentColor"`, `stroke="none"`.
+    - Кореневий `<svg>`: `xmlns="http://www.w3.org/2000/svg"`, `viewBox="0 0 24 24"`, **без** `width` та `height`.
+    - Обов'язкові атрибути: `fill="currentColor"`, `stroke="none"`.
 3. **`meta.json`** (відповідає `tools/icon-meta.schema.json`):
-   ```json
-   {
-     "name": "arrow-right",
-     "categories": ["arrows"],
-     "tags": ["direction", "next", "forward"],
-     "aliases": [],
-     "deprecated": false
-   }
-   ```
-   - `name` має точно збігатися з назвою папки.
-   - Усі `name` та `aliases` мають бути унікальними по всьому каталогу `icons/`.
+    ```json
+    {
+        "name": "arrow-right",
+        "categories": ["arrows"],
+        "tags": ["direction", "next", "forward"],
+        "aliases": [],
+        "deprecated": false
+    }
+    ```
+    - `name` має точно збігатися з назвою папки.
+    - Усі `name` та `aliases` мають бути унікальними по всьому каталогу `icons/`.
 
 #### Обмеження валідатора (`tools/src/validator.ts`)
+
 - Дозволені лише примітиви: `path`, `circle`, `rect`, `line`, `polyline`, `polygon`, `ellipse` (без `<g>`, `<defs>`, `<script>`, `<style>`, `<text>`, `<image>`, `<mask>`, `<filter>`).
 - Заборонені атрибути `id`, `class`, `style` та `on*`.
 - У `fill` і `stroke` дозволені лише `"currentColor"` або `"none"` (жодних hardcoded hex/rgb/імен кольорів).
 
 #### Порядок перевірки після змін у `icons/`
+
 1. Запустити `pnpm validate:icons && pnpm generate:icons`.
 2. Перевірити візуально в `pnpm dev:preview` обидва варіанти (`outline` і `solid`) на різних `size` та `strokeWidth`.
 3. Оновити статус у `ICON_CATALOG.md`.
@@ -79,14 +81,14 @@ pnpm dev:preview
 ### 4. Правила рантайму та публічного API
 
 - **Префікси та атрибути:**
-  - Базовий клас `<svg>`: `bicon`
-  - Клас конкретної іконки: `bicon-<kebab-name>-<variant>` (наприклад, `bicon-house-outline`)
-  - Атрибут автозаміни у Vanilla JS (`createIcons`): `data-bicon`
+    - Базовий клас `<svg>`: `bicon`
+    - Клас конкретної іконки: `bicon-<kebab-name>-<variant>` (наприклад, `bicon-house-outline`)
+    - Атрибут автозаміни у Vanilla JS (`createIcons`): `data-bicon`
 - **Захист `solid`-варіантів:**
-  - У `packages/icons/src/createElement.ts` та `packages/icons-vue/src/Icon.ts` пропси/атрибути `strokeWidth`, `absoluteStrokeWidth`, `stroke-width`, `stroke-linecap`, `stroke-linejoin`, `stroke` **ніколи** не повинні додавати обводку на `solid`-іконки.
+    - У `packages/icons/src/createElement.ts` та `packages/icons-vue/src/Icon.ts` пропси/атрибути `strokeWidth`, `absoluteStrokeWidth`, `stroke-width`, `stroke-linecap`, `stroke-linejoin`, `stroke` **ніколи** не повинні додавати обводку на `solid`-іконки.
 - **SSR та Tree-shaking:**
-  - Жодних звернень до `window`/`document` на верхньому рівні модулів (перевіряється SSR-тестом у `tests/icons-vue.test.ts`).
-  - У всіх `package.json` має бути `"sideEffects": false`, а кожна іконка генерується у власний файл `icons/<name>-<variant>.ts` (перевіряється через `esbuild` у `tests/tree-shaking.test.ts`).
+    - Жодних звернень до `window`/`document` на верхньому рівні модулів (перевіряється SSR-тестом у `tests/icons-vue.test.ts`).
+    - У всіх `package.json` має бути `"sideEffects": false`, а кожна іконка генерується у власний файл `icons/<name>-<variant>.ts` (перевіряється через `esbuild` у `tests/tree-shaking.test.ts`).
 
 ### 5. Як додати новий фреймворк-пакет (наприклад, `@bestiary-ui/icons-react`)
 
@@ -157,30 +159,32 @@ pnpm dev:preview
 Each icon `<kebab-name>` inside `icons/<kebab-name>/` must contain 3 files:
 
 1. **`outline.svg`**
-   - Root `<svg>`: `xmlns="http://www.w3.org/2000/svg"`, `viewBox="0 0 24 24"`, **no** hardcoded `width` or `height`.
-   - Required attributes: `fill="none"`, `stroke="currentColor"`, `stroke-width="2"`, `stroke-linecap="round"`, `stroke-linejoin="round"`.
+    - Root `<svg>`: `xmlns="http://www.w3.org/2000/svg"`, `viewBox="0 0 24 24"`, **no** hardcoded `width` or `height`.
+    - Required attributes: `fill="none"`, `stroke="currentColor"`, `stroke-width="2"`, `stroke-linecap="round"`, `stroke-linejoin="round"`.
 2. **`solid.svg`**
-   - Root `<svg>`: `xmlns="http://www.w3.org/2000/svg"`, `viewBox="0 0 24 24"`, **no** hardcoded `width` or `height`.
-   - Required attributes: `fill="currentColor"`, `stroke="none"`.
+    - Root `<svg>`: `xmlns="http://www.w3.org/2000/svg"`, `viewBox="0 0 24 24"`, **no** hardcoded `width` or `height`.
+    - Required attributes: `fill="currentColor"`, `stroke="none"`.
 3. **`meta.json`** (validated against `tools/icon-meta.schema.json`):
-   ```json
-   {
-     "name": "arrow-right",
-     "categories": ["arrows"],
-     "tags": ["direction", "next", "forward"],
-     "aliases": [],
-     "deprecated": false
-   }
-   ```
-   - `name` must match the directory name.
-   - All `name` and `aliases` values must be globally unique across `icons/`.
+    ```json
+    {
+        "name": "arrow-right",
+        "categories": ["arrows"],
+        "tags": ["direction", "next", "forward"],
+        "aliases": [],
+        "deprecated": false
+    }
+    ```
+    - `name` must match the directory name.
+    - All `name` and `aliases` values must be globally unique across `icons/`.
 
 #### Validator Rules (`tools/src/validator.ts`)
+
 - Allowed SVG primitives only: `path`, `circle`, `rect`, `line`, `polyline`, `polygon`, `ellipse` (no `<g>`, `<defs>`, `<script>`, `<style>`, `<text>`, `<image>`, `<mask>`, `<filter>`).
 - Forbidden attributes: `id`, `class`, `style`, and `on*` event handlers.
 - Only `"currentColor"` or `"none"` are allowed for `fill` and `stroke` (no hardcoded hex/rgb/named colors).
 
 #### Verification Workflow After Editing `icons/`
+
 1. Run `pnpm validate:icons && pnpm generate:icons`.
 2. Visually inspect both `outline` and `solid` variants in `pnpm dev:preview` across different `size` and `strokeWidth` values.
 3. Update the icon status in `ICON_CATALOG.md`.
@@ -189,14 +193,14 @@ Each icon `<kebab-name>` inside `icons/<kebab-name>/` must contain 3 files:
 ### 4. Runtime & Public API Rules
 
 - **Prefixes and attributes:**
-  - Base `<svg>` class: `bicon`
-  - Per-icon class: `bicon-<kebab-name>-<variant>` (e.g., `bicon-house-outline`)
-  - Vanilla JS auto-replace attribute (`createIcons`): `data-bicon`
+    - Base `<svg>` class: `bicon`
+    - Per-icon class: `bicon-<kebab-name>-<variant>` (e.g., `bicon-house-outline`)
+    - Vanilla JS auto-replace attribute (`createIcons`): `data-bicon`
 - **Protecting `solid` variants:**
-  - In `packages/icons/src/createElement.ts` and `packages/icons-vue/src/Icon.ts`, `strokeWidth`, `absoluteStrokeWidth`, `stroke-width`, `stroke-linecap`, `stroke-linejoin`, and `stroke` must **never** add a stroke to `solid` icons.
+    - In `packages/icons/src/createElement.ts` and `packages/icons-vue/src/Icon.ts`, `strokeWidth`, `absoluteStrokeWidth`, `stroke-width`, `stroke-linecap`, `stroke-linejoin`, and `stroke` must **never** add a stroke to `solid` icons.
 - **SSR & Tree-shaking:**
-  - No top-level `window` or `document` access (verified by the SSR test in `tests/icons-vue.test.ts`).
-  - Every `package.json` must declare `"sideEffects": false`, and every icon variant is emitted into its own `icons/<name>-<variant>.ts` file (verified via `esbuild` in `tests/tree-shaking.test.ts`).
+    - No top-level `window` or `document` access (verified by the SSR test in `tests/icons-vue.test.ts`).
+    - Every `package.json` must declare `"sideEffects": false`, and every icon variant is emitted into its own `icons/<name>-<variant>.ts` file (verified via `esbuild` in `tests/tree-shaking.test.ts`).
 
 ### 5. Adding a New Framework Package (e.g., `@bestiary-ui/icons-react`)
 
