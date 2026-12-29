@@ -2,7 +2,7 @@
   <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 7.5 3 V 4.5" />
   <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 15 3 V 4.5" />
   <path d="M 5 3.5 H 17.5 A 3 3 0 0 1 20.5 6.5 V 8.7 H 2 V 6.5 A 3 3 0 0 1 5 3.5 Z" />
-  <path d="M 2 10.1 H 20.5 V 12.48 A 5.85 5.85 0 0 0 13.23 21.5 H 5 A 3 3 0 0 1 2 18.5 Z" />
+  <path d="M 2 10.1 H 20.5 V 11.3 A 0.75 0.75 0 0 1 19.49 12 A 5.85 5.85 0 0 0 12.41 20.38 A 0.75 0.75 0 0 1 11.76 21.5 H 5 A 3 3 0 0 1 2 18.5 Z" />
   <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 19.72 18.42 L 20.73 18.84" />
   <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 18.42 19.72 L 18.84 20.73" />
   <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 16.58 19.72 L 16.16 20.73" />

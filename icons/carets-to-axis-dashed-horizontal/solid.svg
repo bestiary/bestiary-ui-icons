@@ -3,6 +3,6 @@
   <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 8.4 12 L 10.2 12" />
   <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 13.8 12 L 15.6 12" />
   <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 19.2 12 L 21 12" />
-  <path d="M 7.89 4.41 A 1 1 0 0 1 8.6 2.7 L 15.4 2.7 A 1 1 0 0 1 16.11 4.41 L 12.71 7.81 A 1 1 0 0 1 11.29 7.81 Z" />
-  <path d="M 11.29 16.19 A 1 1 0 0 1 12.71 16.19 L 16.11 19.59 A 1 1 0 0 1 15.4 21.3 L 8.6 21.3 A 1 1 0 0 1 7.89 19.59 Z" />
+  <path d="M 13.81 2.7 A 1.7 1.7 0 0 1 15.01 5.6 L 13.2 7.41 A 1.7 1.7 0 0 1 10.8 7.41 L 8.99 5.6 A 1.7 1.7 0 0 1 10.19 2.7 Z" />
+  <path d="M 10.19 21.3 A 1.7 1.7 0 0 1 8.99 18.4 L 10.8 16.59 A 1.7 1.7 0 0 1 13.2 16.59 L 15.01 18.4 A 1.7 1.7 0 0 1 13.81 21.3 Z" />
 </svg>

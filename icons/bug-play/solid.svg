@@ -1,10 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 8.5 3 L 10 4.5" />
-  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 15.5 3 L 14 4.5" />
-  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 3.5 6 A 3.5 3.5 0 0 0 6.5 9.5" />
-  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 20.5 6 A 3.5 3.5 0 0 1 17.5 9.5" />
-  <line fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" x1="3" y1="13" x2="6.5" y2="13" />
-  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 3.8 20.5 A 3.5 3.5 0 0 1 7.2 17.2" />
-  <path d="M 12 2.4 A 3.8 3.8 0 0 0 8.2 6.2 V 6.9 A 4.5 4.5 0 0 0 5.5 11 V 14.2 A 6.5 6.5 0 0 0 12.2 20.7 V 13.6 A 2.6 2.6 0 0 1 16.4 11.5 L 18.5 12.7 V 11 A 4.5 4.5 0 0 0 15.8 6.9 V 6.2 A 3.8 3.8 0 0 0 12 2.4 Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 8.5 3 L 10 4.5 M 15.5 3 L 14 4.5 M 3.5 6 A 3.5 3.5 0 0 0 6.5 9.5 M 20.5 6 A 3.5 3.5 0 0 1 17.5 9.5 M 3 13 H 6.5 M 3.8 20.5 A 3.5 3.5 0 0 1 7.2 17.2" />
+  <path d="M 12 2.4 A 3.8 3.8 0 0 0 8.2 6.2 V 6.9 A 4.5 4.5 0 0 0 5.5 11 V 14.2 A 6.5 6.5 0 0 0 11.78 20.7 A 0.6 0.6 0 0 0 12.4 20.1 V 14.2 A 2.9 2.9 0 0 1 16.79 11.71 L 17.59 12.19 A 0.6 0.6 0 0 0 18.5 11.68 V 11 A 4.5 4.5 0 0 0 15.8 6.9 V 6.2 A 3.8 3.8 0 0 0 12 2.4 Z" />
   <path d="M 13.8 14.2 A 1.5 1.5 0 0 1 16.1 12.9 L 21.1 15.9 A 1.6 1.6 0 0 1 21.1 18.7 L 16.1 21.6 A 1.5 1.5 0 0 1 13.8 20.3 Z" />
 </svg>

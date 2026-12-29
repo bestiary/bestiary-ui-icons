@@ -2,9 +2,9 @@
   <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 7.5 3 V 4.5" />
   <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 15 3 V 4.5" />
   <path d="M 5 3.5 H 17.5 A 3 3 0 0 1 20.5 6.5 V 8.7 H 2 V 6.5 A 3 3 0 0 1 5 3.5 Z" />
-  <path d="M 2 10.1 H 10.35 V 15.4 A 6.15 6.15 0 0 0 12.82 21.5 H 5 A 3 3 0 0 1 2 18.5 Z" />
-  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 20.12 15.71 A 3.8 3.8 0 0 0 13.18 14.49" />
-  <path d="M 16.21 14.29 A 1 1 0 0 1 15.5 16 L 12.6 16 A 1 1 0 0 1 11.6 15 L 11.6 12.1 A 1 1 0 0 1 13.31 11.39 Z" />
-  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 12.68 17.29 A 3.8 3.8 0 0 0 19.62 18.51" />
-  <path d="M 16.59 18.71 A 1 1 0 0 1 17.3 17 L 20.2 17 A 1 1 0 0 1 21.2 18 L 21.2 20.9 A 1 1 0 0 1 19.49 21.61 Z" />
+  <path d="M 2 10.1 H 10.25 V 16.5 A 6.15 6.15 0 0 0 11.56 20.29 A 0.75 0.75 0 0 1 10.96 21.5 H 5 A 3 3 0 0 1 2 18.5 Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 19.96 14.91 A 3.9 3.9 0 0 0 13.33 14.1" />
+  <path d="M 13.24 11.36 L 15.84 13.96 A 0.9 0.9 0 0 1 15.2 15.5 H 12.6 A 0.9 0.9 0 0 1 11.7 14.6 V 12 A 0.9 0.9 0 0 1 13.24 11.36 Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 12.84 18.09 A 3.9 3.9 0 0 0 19.47 18.9" />
+  <path d="M 19.56 21.64 L 16.96 19.04 A 0.9 0.9 0 0 1 17.6 17.5 H 20.2 A 0.9 0.9 0 0 1 21.1 18.4 V 21 A 0.9 0.9 0 0 1 19.56 21.64 Z" />
 </svg>

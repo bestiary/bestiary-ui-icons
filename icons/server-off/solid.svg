@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <path d="M 5.45 2 H 19 A 3 3 0 0 1 22 5 V 8 A 3 3 0 0 1 19 11 H 14.45 Z" />
-  <path d="M 2 5.45 V 8 A 3 3 0 0 0 5 11 H 7.55 Z" />
-  <path fill-rule="evenodd" d="M 5 13 H 9.55 L 18.55 22 H 5 A 3 3 0 0 1 2 19 V 16 A 3 3 0 0 1 5 13 Z M 6.5 16.45 A 1.05 1.05 0 1 0 6.5 18.55 A 1.05 1.05 0 1 0 6.5 16.45 Z" />
-  <path d="M 16.45 13 H 19 A 3 3 0 0 1 22 16 V 18.55 Z" />
+  <path d="M 6.56 3.11 A 0.65 0.65 0 0 1 7.02 2 H 19 A 3 3 0 0 1 22 5 V 8 A 3 3 0 0 1 19 11 H 14.72 A 0.65 0.65 0 0 1 14.26 10.81 Z" />
+  <path d="M 3.11 6.56 A 0.65 0.65 0 0 0 2 7.02 V 8 A 3 3 0 0 0 5 11 H 5.98 A 0.65 0.65 0 0 0 6.44 9.89 Z" />
+  <path fill-rule="evenodd" d="M 5 13 H 9.28 A 0.65 0.65 0 0 1 9.74 13.19 L 17.44 20.89 A 0.65 0.65 0 0 1 16.98 22 H 5 A 3 3 0 0 1 2 19 V 16 A 3 3 0 0 1 5 13 Z M 6.5 16.45 A 1.05 1.05 0 1 0 6.5 18.55 A 1.05 1.05 0 1 0 6.5 16.45 Z" />
+  <path d="M 17.56 14.11 A 0.65 0.65 0 0 1 18.02 13 H 19 A 3 3 0 0 1 22 16 V 16.98 A 0.65 0.65 0 0 1 20.89 17.44 Z" />
   <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 3 3 L 21 21" />
 </svg>

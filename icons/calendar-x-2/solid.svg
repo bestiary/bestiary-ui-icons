@@ -2,7 +2,7 @@
   <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 7.5 3 V 4.5" />
   <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 15 3 V 4.5" />
   <path d="M 5 3.5 H 17.5 A 3 3 0 0 1 20.5 6.5 V 8.7 H 2 V 6.5 A 3 3 0 0 1 5 3.5 Z" />
-  <path d="M 2 10.1 H 20.5 V 13.85 A 2.25 2.25 0 0 0 18.91 14.51 L 18.2 15.22 L 17.49 14.51 A 2.25 2.25 0 0 0 14.31 17.69 L 15.02 18.4 L 14.31 19.11 A 2.25 2.25 0 0 0 13.8 21.5 H 5 A 3 3 0 0 1 2 18.5 Z" />
-  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 15.899999999999999 16.099999999999998 L 20.5 20.7" />
-  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 20.5 16.099999999999998 L 15.899999999999999 20.7" />
+  <path d="M 2 10.1 H 20.5 V 13.33 A 0.65 0.65 0 0 1 20 13.96 A 2.2 2.2 0 0 0 18.94 14.54 L 18.45 15.04 A 0.35 0.35 0 0 1 17.95 15.04 L 17.46 14.54 A 2.2 2.2 0 0 0 14.34 17.66 L 14.84 18.15 A 0.35 0.35 0 0 1 14.84 18.65 L 14.34 19.14 A 2.2 2.2 0 0 0 13.7 20.82 A 0.65 0.65 0 0 1 13.05 21.5 H 5 A 3 3 0 0 1 2 18.5 Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 15.9 16.1 L 20.5 20.7" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 20.5 16.1 L 15.9 20.7" />
 </svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 16.5 11.5 H 18 A 2.5 2.5 0 0 1 20.12 15.32" />
-  <path d="M 7.88 3.42 A 3.6 3.6 0 0 1 13.62 3.42 A 3.25 3.25 0 1 1 15.3 9.45 H 12.9 Z" />
-  <path d="M 14.25 10.8 H 17.5 V 14.05 Z" />
-  <path fill-rule="evenodd" d="M 4 10.8 H 7.35 L 17.08 20.53 A 3 3 0 0 1 14.5 22 H 7 A 3 3 0 0 1 4 19 Z M 9.65 14.2 L 9.65 18.2 A 0.85 0.85 0 0 1 7.95 18.2 L 7.95 14.2 A 0.85 0.85 0 0 1 9.65 14.2 Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 16.5 11.8 H 18 A 2.5 2.5 0 0 1 20.12 15.62" />
+  <path d="M 7.878 4.428 A 0.7 0.7 0 0 1 7.799 3.532 A 3.6 3.6 0 0 1 13.62 3.42 A 3.25 3.25 0 1 1 15.3 9.45 H 13.169 A 0.65 0.65 0 0 1 12.71 9.26 Z" />
+  <path d="M 15.578 10.8 L 16.95 10.8 A 0.55 0.55 0 0 1 17.5 11.35 L 17.5 12.722 A 0.55 0.55 0 0 1 16.561 13.111 L 15.189 11.739 A 0.55 0.55 0 0 1 15.578 10.8 Z" />
+  <path fill-rule="evenodd" d="M 4.6 10.8 H 7.06 A 0.7 0.7 0 0 1 7.555 11.005 L 16.651 20.101 A 0.7 0.7 0 0 1 16.66 21.082 A 3 3 0 0 1 14.5 22 H 7 A 3 3 0 0 1 4 19 V 11.4 A 0.6 0.6 0 0 1 4.6 10.8 Z M 9.65 14.2 L 9.65 18.2 A 0.85 0.85 0 0 1 7.95 18.2 L 7.95 14.2 A 0.85 0.85 0 0 1 9.65 14.2 Z" />
   <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 3 3 L 21 21" />
 </svg>

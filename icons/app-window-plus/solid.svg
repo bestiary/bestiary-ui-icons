@@ -2,7 +2,7 @@
   <path d="M 5 4 H 6.7 V 8.2 H 2 V 7 A 3 3 0 0 1 5 4 Z" />
   <path d="M 8.3 4 H 11.2 V 8.2 H 8.3 V 4 Z" />
   <path d="M 12.8 4 H 19 A 3 3 0 0 1 22 7 V 8.2 H 12.8 V 4 Z" />
-  <path d="M 2 9.8 H 22 V 14.5 A 0.6 0.6 0 0 1 21.4 15.1 H 21.42 A 0.55 0.55 0 0 1 20.87 14.63 A 2.4 2.4 0 0 0 16.12 14.66 A 0.55 0.55 0 0 1 15.66 15.12 A 2.4 2.4 0 0 0 14.2 19.09 A 0.55 0.55 0 0 1 13.79 20 H 5 A 3 3 0 0 1 2 17 Z" />
+  <path d="M 2 9.8 H 22 L 22 12.7 A 1 1 0 0 1 20.26 13.37 A 2.4 2.4 0 0 0 16.13 14.63 A 0.6 0.6 0 0 1 15.63 15.13 A 2.4 2.4 0 0 0 13.85 18.56 A 1 1 0 0 1 12.95 20 H 5 A 3 3 0 0 1 2 17 Z" />
   <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 16 17.5 H 21" />
   <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 18.5 15 V 20" />
 </svg>

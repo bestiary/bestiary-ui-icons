@@ -2,7 +2,7 @@
   <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 7.5 3 V 4.5" />
   <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 15 3 V 4.5" />
   <path d="M 5 3.5 H 17.5 A 3 3 0 0 1 20.5 6.5 V 8.7 H 2 V 6.5 A 3 3 0 0 1 5 3.5 Z" />
-  <path d="M 2 10.1 H 20.5 V 13.9 A 4.95 4.95 0 1 0 14.23 21.5 H 5 A 3 3 0 0 1 2 18.5 Z" />
+  <path d="M 2 10.1 H 20.5 V 12.41 A 0.75 0.75 0 0 1 19.39 13.06 A 4.95 4.95 0 0 0 13 20.31 A 0.75 0.75 0 0 1 12.39 21.5 H 5 A 3 3 0 0 1 2 18.5 Z" />
   <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 18.9 19.3 L 20.8 21.0" />
   <path fill-rule="evenodd" d="M 20.6 17.4 A 3.6 3.6 0 1 0 13.4 17.4 A 3.6 3.6 0 1 0 20.6 17.4 Z M 18.5 17.4 A 1.5 1.5 0 1 0 15.5 17.4 A 1.5 1.5 0 1 0 18.5 17.4 Z" />
 </svg>

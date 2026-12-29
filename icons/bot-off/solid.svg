@@ -1,8 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none">
-  <line fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" x1="3" y1="3" x2="21" y2="21" />
-  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 9.5 4 H 12 V 7" />
-  <line fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" x1="3" y1="14" x2="5" y2="14" />
-  <line fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" x1="19" y1="14" x2="21" y2="14" />
-  <path d="M 11.04 7.5 H 16.5 A 3.5 3.5 0 0 1 20 11 V 16.46 Z" />
-  <path fill-rule="evenodd" clip-rule="evenodd" d="M 5.01 8.55 A 3.5 3.5 0 0 0 4 11 V 17 A 3.5 3.5 0 0 0 7.5 20.5 H 16.5 A 3.5 3.5 0 0 0 16.93 20.47 Z M 7.5 13.5 A 1 1 0 0 1 9.5 13.5 V 15 A 1 1 0 0 1 7.5 15 Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 9.5 4 H 12 V 7.2 M 3 14 H 5 M 19 14 H 21" />
+  <path d="M 12.06 8.61 A 0.65 0.65 0 0 1 12.52 7.5 H 16.5 A 3.5 3.5 0 0 1 20 11 V 14.98 A 0.65 0.65 0 0 1 18.89 15.44 Z" />
+  <path fill-rule="evenodd" d="M 5.56 9.01 A 0.65 0.65 0 0 0 4.55 9.12 A 3.5 3.5 0 0 0 4 11 V 17 A 3.5 3.5 0 0 0 7.5 20.5 H 15.48 A 0.65 0.65 0 0 0 15.94 19.39 Z M 7.5 13.5 A 1 1 0 0 1 9.5 13.5 V 15 A 1 1 0 0 1 7.5 15 Z" />
+  <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M 3 3 L 21 21" />
 </svg>
